@@ -1,0 +1,7 @@
+<resources>
+    <string name="error_invalid_number">请输入有效的数字，例如体重60、身高168。</string>
+    <string name="error_positive_required">体重和身高必须大于0，请重新输入。</string>
+    <string name="error_missing_input">输入信息不完整，请您输入体重和身高。</string>
+    <string name="bmi_result">您的BMI=%1$.2f %2$s</string>
+    <string name="app_name">BMICalerPractice</string>
+    <string name="bmi_description">BMI计算公式：体重(kg) / 身高(m)²\n\n本练习分类规则：\n小于18.5：偏瘦\n18.5及以上、小于25：正常\n25及以上、小于30：超重\n30及以上：肥胖</string></resources>
